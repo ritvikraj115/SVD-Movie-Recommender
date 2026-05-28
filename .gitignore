@@ -1,0 +1,39 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs
+*.log
+
+# Streamlit runtime
+.streamlit/
+
+# Generated model and report artifacts
+models/*.joblib
+models/*.pkl
+reports/*.csv
+reports/*.json
+reports/*.html
+
+# Generated processed data
+data/processed/
