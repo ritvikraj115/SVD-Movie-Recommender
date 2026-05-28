@@ -28,9 +28,7 @@ Thumbs.db
 # Streamlit runtime
 .streamlit/
 
-# Generated model and report artifacts
-models/*.joblib
-models/*.pkl
+# Generated report artifacts
 reports/*.csv
 reports/*.json
 reports/*.html
